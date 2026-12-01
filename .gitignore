@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runs & local artifacts
+hackaton_materials/
+runs/
+bench_local/
+mlz_work/
+
+# MLZero reference material (see links in README)
+mlzero_repo/
+mlzero.pdf
+AutogluonModels/
+catboost_info/
+**/submission.csv
+*.pkl
+*.joblib
+.DS_Store
+
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
